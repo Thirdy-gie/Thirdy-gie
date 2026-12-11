@@ -1,64 +1,24 @@
-<h1 align="center">Hey 👋 I'm Thirdy</h1>
+# Thirdy Divina
 
-<p align="center">
-  A passionate full-stack developer who loves building modern, scalable, and well-designed applications.
+Student developer. I build 3D interfaces in Three.js and the web apps around them, mostly with TypeScript, Next.js and Supabase.
+
+## Selected work
+
+| Project | What it does | Play | Code |
+| --- | --- | --- | --- |
+| Turbo Trails | A 3D kart racer: one circuit, four zones, eleven AI rivals. All art and audio generated in code. | [Play](https://turbo-trails-nu.vercel.app) | [Source](https://github.com/Thirdy-gie/turbo-trails) |
+| 3DCheck | A chess platform on a 3D board, with Stockfish practice, rated online games, replays and analysis. | [Play](https://3-d-check.vercel.app/) | [Source](https://github.com/Thirdy-gie/3D-CHECK) |
+| Campus Ledger | Student records, enrollment, attendance, grades and fees for schools. Roles enforced by Postgres row-level security. | [Open](https://campus-ledger-silk.vercel.app/dashboard) | [Source](https://github.com/Thirdy-gie/campus-ledger) |
+
+Also: [VECTOR](https://scientific-cal-blush.vercel.app/), a scientific calculator you can turn in your hands, and [Bloom](https://bloom-lnm8ij29x-bahay-pro.vercel.app/), a florist atelier drawn in ASCII.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,threejs,nextjs,tailwind,supabase,postgres,vite,git,vercel" alt="TypeScript, JavaScript, Three.js, Next.js, Tailwind CSS, Supabase, PostgreSQL, Vite, Git, Vercel">
 </p>
 
----
+## Contact
 
-### 🚀 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="Next.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="Tailwind CSS" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="Storybook" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="GraphQL" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="Go" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="Rust" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="NestJS" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="Python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="AWS" />
-</div>
-
----
-
-### 🌐 Connect with Me
-
-<div align="center">
-  <!-- Replace # with your actual links -->
-  <a href="#"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25"/></a>
-  <a href="#"><img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&color=1DA1F2&logoColor=white&style=for-the-badge" height="25"/></a>
-  <a href="#"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&color=7289DA&logoColor=white&style=for-the-badge" height="25"/></a>
-  <a href="#"><img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&color=9146FF&logoColor=white&style=for-the-badge" height="25"/></a>
-  <a href="#"><img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&color=0A0A0A&logoColor=white&style=for-the-badge" height="25"/></a>
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <!-- Replace USERNAME with your GitHub username -->
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=dracula" height="150" />
-  <img src="https://github-profile-trophy.vercel.app?username=USERNAME&theme=dracula&row=1&column=6" height="150" />
-</div>
-
----
-
-### 🕹️ Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/pacman-contribution-graph.svg">
-  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/pacman-contribution-graph.svg">
-</picture>
+- Email: [thirdydivina49@gmail.com](mailto:thirdydivina49@gmail.com)
+- GitHub: [@Thirdy-gie](https://github.com/Thirdy-gie)
